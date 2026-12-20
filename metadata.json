@@ -1,0 +1,6 @@
+{
+  "name": "Cadence",
+  "description": "Daily habit tracker with full-year contribution heatmap, streaks, completion trends, and water intake tracker with reminders.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
